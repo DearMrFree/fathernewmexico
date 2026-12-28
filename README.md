@@ -2,6 +2,8 @@
 
 Records and court opinions posted at the request of Freedom Cheteni, the father in the case of Patrick D.
 
+**[See everything in date order, and search it, at judgeschool.org/records](https://judgeschool.org/records/)**
+
 - [His immigration records, 2009](immigration-records-2009/README.md): letters, release forms and one immigration court order
 - [Three law firms in published court opinions](law-firms.md)
 - [When The Pickett Law Firm entered the case](pickett-law-firm-appearances.md): the dates from the court registers, and what they do not show

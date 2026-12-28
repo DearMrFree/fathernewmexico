@@ -7,7 +7,7 @@ These are 17 papers (40 pages) from Marci Beyer, the lawyer for the child’s mo
 | Date | Paper | From | Pages |
 | --- | --- | --- | --- |
 | April 20, May 15 and June 3, 2009 | [Three letters to an immigration officer](2009-04-to-06-three-letters-to-immigration-officer.pdf) | Ms. Beyer | 5 |
-| May 27, 2009 | [Letter to the court’s custody expert, Dr](2009-05-27-letter-to-custody-expert.pdf). Caplan | Ms. Beyer | 2 |
+| May 27, 2009 | [Letter to Dr. Caplan, the court’s custody expert](2009-05-27-letter-to-custody-expert.pdf) | Ms. Beyer | 2 |
 | 2009, undated | [Draft order from the August 31, 2009 hearing](2009-draft-order-from-august-31-hearing.pdf). His lawyers wrote in April 2010 that no such order was in the record. | Ms. Beyer | 5 |
 | Sent October 28, 2009 | [Draft order on discovery](2009-draft-order-on-discovery.pdf) | Ms. Beyer | 2 |
 | Sent October 28, 2009 | [Draft order on releasing his immigration records](2009-draft-order-on-immigration-releases.pdf). The judge signed an order on this on November 4, 2009. | Ms. Beyer | 2 |
