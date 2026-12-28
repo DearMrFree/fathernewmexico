@@ -8,7 +8,7 @@ These are 32 papers (148 pages) from the case of Patrick D., No. D-307-DM-2008-0
 | --- | --- | --- | --- |
 | March 5, 2009 | [Hearing transcript, pages 39 to 44, later filed as an exhibit](2009-03-05-hearing-transcript-pages-39-to-44.pdf) | Court hearing | 6 |
 | January 21, 2010 | [Notice to Court about his immigration records and visits](2010-01-21-notice-to-court.pdf) | Ms. Beyer | 4 |
-| February 17, 2010 | [Response to that notice, and motion for sanctions against Ms](2010-02-17-response-and-motion-for-sanctions.pdf). Beyer | Dr. Cheteni | 7 |
+| February 17, 2010 | [Response to that notice, and motion for sanctions against Ms. Beyer](2010-02-17-response-and-motion-for-sanctions.pdf) | Dr. Cheteni | 7 |
 | May 5, 2011 | [Motion to correct earlier orders on trading financial papers](2011-05-05-motion-to-correct-earlier-orders.pdf). This is an emailed copy without a filing stamp. | Ms. Beyer | 4 |
 | May 5 to July 19, 2011 | [Requests for hearings, a motion for more time, a request for copies, and a motion to vacate](2011-07-14-papers-of-may-and-july-2011.pdf) | Ms. Beyer | 13 |
 | July 19, 2011 | [Request for a hearing on the motion to vacate](2011-07-19-request-for-hearing.pdf) | Ms. Beyer | 2 |
@@ -16,7 +16,7 @@ These are 32 papers (148 pages) from the case of Patrick D., No. D-307-DM-2008-0
 | July 20, 2011 | [Response on financial papers](2011-07-20-response-on-financial-papers.pdf). The tax exhibits are left out. | Ms. Beyer | 5 |
 | July 20, 2011 | [Response on university records, with his August 2009 request from detention](2011-07-20-response-on-university-records.pdf) | Ms. Beyer | 9 |
 | July 20, 2011 | [Response to his second motion for sanctions, with her answers to his accusations](2011-07-20-response-to-second-sanctions-motion.pdf) | Ms. Beyer | 6 |
-| July 22, 2011 | [Motion for sanctions against Dr](2011-07-22-motion-for-rule-11-sanctions.pdf). Cheteni | Ms. Beyer | 5 |
+| July 22, 2011 | [Motion for sanctions against Dr. Cheteni](2011-07-22-motion-for-rule-11-sanctions.pdf) | Ms. Beyer | 5 |
 | July 22, 2011 | [Request for a hearing on that motion](2011-07-22-request-for-hearing.pdf) | Ms. Beyer | 1 |
 | September 14, 2011 | [Motion to show cause on financial papers](2011-09-14-second-motion-to-show-cause.pdf) | Ms. Beyer | 3 |
 | September 27, 2011 | [Notice of unavailability](2011-09-27-notice-of-unavailability.pdf) | Ms. Beyer | 2 |
@@ -39,11 +39,13 @@ These are 32 papers (148 pages) from the case of Patrick D., No. D-307-DM-2008-0
 | October 31, 2012 | [Order moving the November 13 hearing](2012-10-31-order-moving-hearing.pdf) | Judge Goodin | 1 |
 | October 31, 2012 | [Order letting the state join the case](2012-10-31-order-on-state-intervention.pdf). A certificate filed October 29 is the last page. | Judge Goodin | 4 |
 
+Some exhibits to the July 20, 2011 responses are not included.
+
 Marci Beyer was the lawyer for the child's mother. She practiced with Hubert & Hernandez until June 2010, then on her own. Mark Pickett was the lawyer for the grandparents.
 
 ## What is covered
 
-- The family's last name, home addresses and the child's birth date.
+- The last name and home addresses of the mother's family, and the child's birth date.
 - The mother's employers, and her answers about taxes in the hearing transcript.
 - Child support account numbers.
 - One passage in paragraph 16 of the February 2010 filing, and one item in the August 2009 request.
