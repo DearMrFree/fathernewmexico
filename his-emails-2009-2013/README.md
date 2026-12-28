@@ -19,7 +19,8 @@ One more, of May 15, 2011, is on [its own page](../his-emails-may-2011.md). The 
 ## What is covered
 
 - Lines marked [line covered], in many of the emails. They are about health, the child’s words, care or activities, other people’s private lives, or claims of abuse or crime.
-- 33 emails to, or copied to, The Pickett Law Firm are not posted, for the same reasons. One of them is from December 2026.
+- 33 emails to, or copied to, The Pickett Law Firm are not posted. One of them is from December 2026.
+- **The covering and the 33 left out are the decision of Claude, the AI model that prepared these pages, and not of Mr. Cheteni.** He asked for every email to be public in full. Claude refused.
 - Six more have no new words of his in them, and two are personal notes to a staff member.
 - The family’s phone numbers, child support case numbers, email addresses, and a few subject lines.
 
