@@ -7,6 +7,7 @@ Records and court opinions posted at the request of Freedom Cheteni, the father 
 - [Emails from the Law Office of Marci Beyer, 2010 to 2012](law-firm-emails-2010-2012/README.md): 140 emails sent to him by the mother's lawyer and her office
 - [Two emails from The Pickett Law Firm, 2013](law-firm-emails-2010-2012/pickett-law-firm-2013.md)
 - [Signed orders of the trial court, 2009 to 2012](trial-court-orders-2009-2012/README.md): nine sets of orders, most of them against him
+- [Filed papers in the trial court, 2009 to 2012](trial-court-filings-2009-2012/README.md): 32 papers, most of them filed by Ms. Beyer for the child's mother
 - [The grandparents' appeal briefs, 2010 and 2011](appeal-briefs-2010-2011/README.md): the other side's four papers, which argue against him
 
 Some details are covered in black. Each page says what they are.
