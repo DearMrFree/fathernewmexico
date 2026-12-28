@@ -4,6 +4,7 @@ Records and court opinions posted at the request of Freedom Cheteni, the father 
 
 - [His immigration records, 2009](immigration-records-2009/README.md): letters, release forms and one immigration court order
 - [Three law firms in published court opinions](law-firms.md)
+- [When The Pickett Law Firm entered the case](pickett-law-firm-appearances.md): the dates from the court registers, and what they do not show
 - [Emails from the Law Office of Marci Beyer, 2010 to 2012](law-firm-emails-2010-2012/README.md): 140 emails sent to him by the mother's lawyer and her office
 - [Emails from The Pickett Law Firm, 2009 to 2013](law-firm-emails-2010-2012/pickett-law-firm-2009-2013.md): 149 emails sent to him by the grandparents' lawyer and his office
 - [Emails from Hubert & Hernandez, 2009 and 2010](law-firm-emails-2010-2012/hubert-hernandez-2009-2010.md): 10 short emails from Ms. Beyer's staff
