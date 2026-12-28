@@ -1,10 +1,10 @@
 # Emails from the Law Office of Marci Beyer, 2010 to 2012
 
-These are 123 emails that attorney Marci E. Beyer or her office sent to Freedom Cheteni. She was the lawyer for the mother in the case of Patrick D. They are posted at his request.
+These are 140 emails that attorney Marci E. Beyer or her office sent to Freedom Cheteni. She was the lawyer for the mother in the case of Patrick D. Voters elected her a district judge on November 6, 2012. All but the last of these emails were sent before that day. They are posted at his request.
 
 - **One side of the conversation.** His replies and the attachments are not here.
 - **Copied by machine.** Words in [brackets] replace covered details: phone numbers, email addresses, staff names, employers, amounts, and the names of family members. Office signature lines are left out. Spelling is as written.
-- **Seventeen more emails are not posted.** They describe the child’s care and visits, or the mother’s pay and jobs. Their numbers are 3, 9, 10, 14, 18, 21, 23, 25, 37, 39, 40, 41, 54, 59, 62, 136, 140.
+- **A few lines are covered.** In emails 3, 9, 41, 54 and 62, lines about the mother’s jobs, taxes or schooling, or about the child’s care, are covered and marked.
 - **These are one lawyer’s statements in a dispute.** Nothing here is a finding by a court. No finding of misconduct against her was found in the records searched.
 
 ## 2010
@@ -24,6 +24,14 @@ Mr Cheteni, I also do not agree with your motion or the relief requested. Marci 
 **Attachments:** 0
 
 Mr Cheteni, I received a telephone call from you today, but after we exchanged greetings, the call terminated. I am not sure what the problem was. If you wish to discuss anything with me, please call me back. I will be in meetings most of Wednesday, but available most of Thursday and Friday. Marci Beyer
+
+### 3. Thursday, July 29, 2010, 5:26 PM
+
+**From:** Marci E. Beyer  
+**Subject:** RE: tc today  
+**Attachments:** 0
+
+I have discussed with [the mother] the proposal that you made for you and her to share joint legal custody, but [the mother] does not wish to agree to such an arrangement at this time. It would be difficult to make joint decisions regarding Patrick D.'s care given the distance between the parents and the inability of the parents to communicate. [lines about the mother or child covered] Marci Beyer
 
 ### 4. Monday, October 18, 2010, 6:27 PM
 
@@ -65,6 +73,22 @@ I thought that I had provided you [the mother]'s tax returns, but I will check m
 
 Note, I have not received your tax returns and w-2 for 2009, and I have not provided you with [the mother]'s. We need to make arrangement to exchange financial information. Marci Beyer
 
+### 9. Wednesday, November 17, 2010, 2:41 PM
+
+**From:** Marci E. Beyer, copied to Mark Pickett  
+**Subject:** RE: [the mother] tax information  
+**Attachments:** 0
+
+You have sent me numerous emails over the last month or so asking for various kinds of information and complaining that [the mother] did not provide proof that she completed a parenting class. I will try to address all of the requirements from the orders individually. In order to do this, I reviewed a number of the orders in the case. Parenting classes: I found the court order that ordered you to attend parenting classes, but [the mother] was not ordered to attend. If you have ever filed your certificate of completion of the classes with the court, you did not provide me a copy The court order is dated December 4, 2009 and it says" IT IS FURTHER ORDERED that Respondent Freedom Cheteni shall enroll in a parenting class that is at least 12 weeks long. Mr. Cheteni shall provide documentation of completion of the parenting class to the parties and the court." Address, employer and address, telephone number and whether attending school and information about school: The court order dated December 4, 2000 states: IT IS FURTHER ORDERED that Mr Cheteni shall inform the Petitioners( petitioner in the kinship guardianship case) of his address, his employer and address, his telephone number, whether he is attending school and if he is attending school , the name of the school and its address. Mr Chetini shall immediately inform Petitioners of any changes." Again, this is not a reciprocal requirement for [the mother]. Financial information : Both parties are to exchange financial information and new Mexico Law provides for this as a standard. You have not given me w-2's and tax returns for 2009, nor have you given me any pay information for 2010. [lines about the mother or child covered] [lines about the mother or child covered] I request you 2009 tax return with W-2's and 1099's provided and a documentation of your year to date income for 2010. If you write to me and request any other information regarding [the mother], please cite to me the order that provides that [the mother] needs to provide the information.
+
+### 10. Thursday, November 18, 2010, 10:25 AM
+
+**From:** Ms. Beyer’s office  
+**Subject:** RE: tc today  
+**Attachments:** 1
+
+Mr. Chetani, Per correspondence from Marci, dated November 17, 2010, attached are paystubs for [the mother] from [employer] and [employer]. Additional information, will be provided as it is received. As a reminder, you need to provide the following: Documentation of completion of parenting class Your current address, employer and address, telephone number, whether you are attending school and school information W-2's and tax returns for 2009 Year to date income for 2010 Please provide the above information as soon as possible. Thank you. [withheld] Paralegal to Marci E. Beyer
+
 ### 11. Thursday, November 18, 2010, 7:41 PM
 
 **From:** Marci E. Beyer, copied to Mark Pickett  
@@ -88,6 +112,14 @@ I am sorry for my last email as it wasn't clear. I have received no w-2s or tax 
 **Attachments:** 0
 
 Let me be perfectly clear. I have not received any documentation or information regarding your employment or your income for 2009, including w-2's and tax returns. I have not received any documentation regarding your income for 2010. You have advised me that you work for [your employer]. You are required to provide more. Marci Beyer
+
+### 14. Wednesday, November 24, 2010, 10:31 AM
+
+**From:** Ms. Beyer’s office  
+**Subject:** [the mother] W-2's  
+**Attachments:** 1
+
+November 24, 2010 Mr. Chetani, Attached are [the mother]'s W-2's for [employer] and [employer]. We are still waiting on the following information from you: Documentation of completion of parenting class Your current address, employer and address, telephone number, whether you are attending school and school information W-2's and tax returns for 2009 Year to date income for 2010 Thank you! [withheld] Paralegal to Marci E. Beyer
 
 ### 15. Wednesday, November 24, 2010, 1:26 PM
 
@@ -115,6 +147,14 @@ January 12, 2011 Mr. Chetani, We still haven't received information from you reg
 
 The information requested will not be provided. There is no pending request for attorney fees nor order entered on attorney fees. Marci Beyer
 
+### 18. Tuesday, March 22, 2011, 7:33 PM
+
+**From:** Marci E. Beyer  
+**Subject:** Automatic reply: Spring Break with Patrick D. in California  
+**Attachments:** 0
+
+I will be out of the office from the end of the day Friday, March 18, 2011 and will not return until at noon, the earliest Tuesday, March 29, 2011. I will be out of the Country and not be able to check emails regularly, therefore, if you have a matter that needs immediate attention, please contact [withheld] at my office at [withheld] and she will try to help you until I return.
+
 ### 19. Thursday, April 21, 2011, 5:15 PM
 
 **From:** Marci E. Beyer, copied to Mark Pickett  
@@ -131,6 +171,14 @@ You are correct, the court order requires that the parents exchange financial in
 
 You are complaining about my obtaining information by way of a Freedom Of Information Act request. A Freedom of Information Act request is, by its very nature, a request for public records that the public has a right to see. The information obtained by such a request is available to any one , in any capacity. The only time I ever had access to any information, other than what I could get under my rights as a member of the public under the Act, was when you signed a release pursuant to Judge Murphy's order. I received no information pursuant to that release. The only information that I have was requested and received pursuant to the Freedom of Information Act.
 
+### 21. Thursday, May 5, 2011, 10:05 AM
+
+**From:** Marci E. Beyer, copied to Mark Pickett  
+**Subject:** RE: Summer Plans with my Child Patrick D.  
+**Attachments:** 0
+
+Pursuant to current ruling court orders in the custody/ guardianship case, you have very specific visitation rights, supervised by FYI. If you try to exercise those rights to which you are entitled, I believe that all parties, including [the mother], will make sure you get the visitations. The court has ordered that you attend a 12 week intensive parenting class and that you file a certificate of attendance with the court. I reviewed the case history recently and you have not filed such a certificate. The court has ordered that you provide certain financial information which is relevant to child support. You have not provided this information for 2009 or 2010 or for 2011. You said you provided your 2009 financial information, but I never got it. I would suggest that you provide the information in some verifiable fashion. Certified mail or Federal express would be verifiable. You say you are working as a teacher, and if so, you should be able to afford the couple of dollars certified mail costs or the [amount] or so dollars that federal express costs.
+
 ### 22. Thursday, May 5, 2011, 10:59 AM
 
 **From:** Ms. Beyer’s office  
@@ -139,6 +187,14 @@ You are complaining about my obtaining information by way of a Freedom Of Inform
 
 Mr. Cheteni, Attached is a letter with information you requested from [the mother], the documents have also been sent via regular mail and certified mail today. I am also attaching the Motion to correct previous orders regarding parent's obloigation to exchange financial information regading child support. Ms. Beyer would like your position on this Motion. Once your review it please advise this office of your position. Thanks [withheld] Legal Assistant for Marci Beyer [withheld]
 
+### 23. Thursday, May 5, 2011, 11:28 AM
+
+**From:** Marci E. Beyer, copied to Mark Pickett  
+**Subject:** RE: Parenting Class  
+**Attachments:** 1
+
+An order was entered on October 24, 2008 ordering you to attend parenting class at Premier Services, which is a one half day program that all parenst in custody litigation are order to attend . A Certificate of your attendance at that program was filed with the court on or about April 13, 2009. On December 4, 2009, an Amended Order on Petition For Appointment of Kinship Guardianship was entered and on, page 3, numbered paragraph 10., the third paragraph of that order states "...Freedom Cheteni shall enroll in a parenting course which is a least 12 weeks long. Mr. Cheteni shall provide documentation of completion of the parenting course to the parties and the Court." I am attaching the order that contains this language. Further the same order provides for your visitation. Please advise when you plan to exercise your visits and contact FYI to set up those visits.
+
 ### 24. Thursday, May 5, 2011, 11:47 AM
 
 **From:** Marci E. Beyer, copied to Mark Pickett  
@@ -146,6 +202,14 @@ Mr. Cheteni, Attached is a letter with information you requested from [the mothe
 **Attachments:** 0
 
 You are wrong, but I am finished discussing this issue with you.
+
+### 25. Thursday, May 5, 2011, 2:11 PM
+
+**From:** Marci E. Beyer  
+**Subject:** RE: Parenting Class  
+**Attachments:** 0
+
+You misinterpret my email in this regard. I am not suggesting that you need to notify [the mother] or ask her permission, I am merely pointing out that you have rights which I believe everyone will support, if you want to see Patrick D.. If you want to see him, follow the court order. I believe you need to set it up with FYI who needs to schedule in advance, and you need to notify the guardians. You keep saying you want to visit and I am suggesting that you do it.
 
 ### 26. Thursday, May 19, 2011, 1:03 PM
 
@@ -235,6 +299,14 @@ You are either delusional or you make things up.
 
 You can not simply add parties to the caption of a case. If you wish to add me as a party you need to file a motion to join me as a party. I am not a party to the case. I do not agree with the allegations or the relief you request in the referred to motion.
 
+### 37. Wednesday, June 22, 2011, 2:37 PM
+
+**From:** Marci E. Beyer, copied to Mark Pickett  
+**Subject:** visitation with Patrick D.  
+**Attachments:** 0
+
+I just finished a complete review of your motion recent pleading which asks for sanctions against me, but the issue I wish to address here is your right to visit Patrick D.. In paragraph 32 of your motion you state that the court should enforce the Amended Order dated December 4, 2009. You do not need an order to enforce that order, all parties to this case will honor your rights to see Patrick D.. The problem is that you have not asked to see Patrick D. at FYI in Las Cruces as provided for by the order. I just want to make it clear that you have a right to visit Patrick D. as provided for in that order and neither [the mother] nor [the grandparents] will deny you that right. I have in the past asked you when you would like to visit with Patrick D. within the parameters of that order and you have not responded in any way. Please let me and Mr Pickett know when you would like to visit Patrick D. at FYI and I am sure that all parties will accommodate that request.
+
 ### 38. Thursday, June 23, 2011, 10:09 AM
 
 **From:** Marci E. Beyer  
@@ -242,6 +314,30 @@ You can not simply add parties to the caption of a case. If you wish to add me a
 **Attachments:** 0
 
 I oppose your motion.
+
+### 39. Thursday, June 23, 2011, 10:10 AM
+
+**From:** Marci E. Beyer, copied to Mark Pickett  
+**Subject:** RE: visitation with Patrick D.  
+**Attachments:** 0
+
+You have asked to see him in California and unsupervised. You have not asked in some time to see him at FYI in Las Cruces. Please advise as to when you would like to see Patrick D. in Las Cruces at FYI.
+
+### 40. Friday, June 24, 2011, 12:16 PM
+
+**From:** Marci E. Beyer  
+**Subject:** RE: visitation with Patrick D.  
+**Attachments:** 0
+
+Per the order, your visitations are to be at FYI in Las Cruces. When do you want to see him here?
+
+### 41. Tuesday, June 28, 2011, 6:19 PM
+
+**From:** Marci E. Beyer  
+**Subject:** RE: [the mother]'s Tax information  
+**Attachments:** 0
+
+I received your request for financial information. I will get the pay stubs from [the mother]. I don't think she has associated forms for her tax returns [covered], but I will ask.
 
 ### 42. Wednesday, June 29, 2011, 11:24 AM
 
@@ -339,6 +435,14 @@ Attached are the scans for the Motion to Vacate, filed with the court today. A c
 
 Attached is the filed Request for Setting on our Motion to Vacate. A hard copy is going in the mail today.
 
+### 54. Wednesday, July 20, 2011, 5:26 PM
+
+**From:** Ms. Beyer’s office  
+**Subject:** Pleadings filed July 20, 2011  
+**Attachments:** 5
+
+Attached are a number of endorsed copies of pleadings filed today. Hard copies are going in today's mail. Also attached are [the mother]'s paystubs from [employer] and [employer] from January 2011 to date. [lines about the mother or child covered] We remind you that we still need your 2010 tax return, including all W-2 forms, 1099 forms, and schedules. We also request that you provide all of your 2011 paystubs and income information. We also ask that you resend your complete 2009 tax return. The copy you sent had your W-2 obscuring the bottom half of the first page of your 1040 tax form, and the second page of the 1040 was cropped to only be the signature portion, which was unsigned. If you attached any schedules, or other W-2 forms or 1099 forms to your 2009 tax return, we do need a copy of those as well.
+
 ### 55. Thursday, July 21, 2011, 3:57 PM
 
 **From:** Ms. Beyer’s office, copied to Mark Pickett  
@@ -371,6 +475,14 @@ Attached is a Request for Setting for presentment of the order from the June 17,
 
 Attached are the endorsed Motion for Rule 1-011 Sanctions and request for setting on same, filed today. Hard copies are going in today's mail.
 
+### 59. Wednesday, July 27, 2011, 9:28 AM
+
+**From:** Ms. Beyer’s office, copied to Mark Pickett  
+**Subject:** Witnesses for 8/5/11 hearing  
+**Attachments:** 0
+
+Mr. Cheteni, Marci asked me to let you know that she intends to call [the mother], [a grandparent], and [withheld] as witnesses for the August 5, 2011 hearing.
+
 ### 60. Thursday, July 28, 2011, 12:08 PM
 
 **From:** Marci E. Beyer  
@@ -386,6 +498,14 @@ Attached are the endorsed Motion for Rule 1-011 Sanctions and request for settin
 **Attachments:** 0
 
 I will be out of the office from the end of the day Thursday, July 21, 2011 and will not return until at noon, the earliest Monday, August 1, 2011. I will be out of the State and not be able to check emails regularly, therefore, if you have a matter that needs immediate attention, please contact [withheld] or [withheld] at my office at [withheld] or email at [withheld], and she will try to help you until I return.
+
+### 62. Wednesday, August 3, 2011, 9:24 AM
+
+**From:** Ms. Beyer’s office  
+**Subject:** Last set of paystubs  
+**Attachments:** 1
+
+Attached is a document showing [covered]. You now have every one of [the mother]'s paystubs [covered] through July 8, 2011. As a reminder, we have not received a single paystub from you for 2011. We again request that you provide a copy of all 2011 paystubs from each and every employer. Thank you.
 
 ### 63. Thursday, August 4, 2011, 8:41 AM
 
@@ -973,6 +1093,14 @@ Attached is a proposed Motion to Continue November 13, 2012 Hearing for your rev
 
 (no text)
 
+### 136. Thursday, November 1, 2012, 3:25 PM
+
+**From:** Marci E. Beyer  
+**Subject:** RE: Visit from Nov 12th- 14  
+**Attachments:** 0
+
+The judge has continued this hearing. Check with the court. MARci Beyer
+
 ### 137. Friday, November 2, 2012, 10:27 AM
 
 **From:** Ms. Beyer’s office, copied to Mark Pickett  
@@ -996,3 +1124,11 @@ Attached are two additional pleadings for your records.
 **Attachments:** 0
 
 Great. If you are trying to get personal service on me I would probably accept service, but if you feel the need to serveme personally you would most likely find me at the office and you know the address. I am here much more than I am at home. Marci Beyer
+
+### 140. Thursday, November 8, 2012, 12:22 PM
+
+**From:** Marci E. Beyer, copied to Mark Pickett  
+**Subject:** RE: Request for Production and Certificate of Service  
+**Attachments:** 0
+
+The Subpoena Duces Tecum was for you to bring documents to the November 13 hearing which has now been continued by the judge. If you intend to visit with Patrick D., then you need to set that up with FYI. I am closing my practice and will no longer be representing [the mother]. She will obtain other counsel who will be entering an appearance. Marci Beyer
