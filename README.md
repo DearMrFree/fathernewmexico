@@ -4,6 +4,8 @@ Records and court opinions posted at the request of Freedom Cheteni, the father 
 
 **[See everything in date order, and search it, at judgeschool.org/records](https://judgeschool.org/records/)**
 
+**[Read and search the Pickett emails in date order](https://fathernewmexico.com/emails.html)**
+
 - [His immigration records, 2009](immigration-records-2009/README.md): letters, release forms and one immigration court order
 - [Three law firms in published court opinions](law-firms.md)
 - [When The Pickett Law Firm entered the case](pickett-law-firm-appearances.md): the dates from the court registers, and what they do not show
@@ -15,7 +17,7 @@ Records and court opinions posted at the request of Freedom Cheteni, the father 
 - [Filed papers in the trial court, 2009 to 2012](trial-court-filings-2009-2012/README.md): 32 papers, most of them filed by Ms. Beyer for the child's mother
 - [More orders and filings, 2009 to 2012](pickett-law-firm-court-papers-2009-2012/README.md): 18 papers sent by the grandparents' lawyers, including the October 2012 order that continued the guardianship
 - [Letters and drafts from the mother's lawyer, 2009 to 2012](law-firm-letters-and-drafts-2009-2012/README.md): 17 papers, including three letters about him to an immigration officer. They are not court rulings.
-- [His emails to the lawyers, 2009 to 2013](his-emails-2009-2013/README.md): 348 emails he sent to Mark Pickett, Marci Beyer and their offices
+- [His emails to the lawyers, 2009 to 2026](his-emails-2009-2013/README.md): 432 emails he sent to Mark Pickett, Marci Beyer and their offices
 - [Five of his own emails, May 15 and 16, 2011](his-emails-may-2011.md): to Andrew Brooks, to Marci Beyer and Mark Pickett, and to Edward Ricco
 - [His appeal papers and the appeal courts' papers, 2010 to 2012](his-appeal-papers-2010-2012/README.md): nine papers, including the 2011 ruling in his favor that the state Supreme Court reversed in 2012
 - [The grandparents' appeal briefs, 2010 and 2011](appeal-briefs-2010-2011/README.md): the other side's four papers, which argue against him
