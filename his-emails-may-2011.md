@@ -1,12 +1,31 @@
-# Three emails by Freedom Cheteni, May 15 and 16, 2011
+# Five emails by Freedom Cheteni, May 15 and 16, 2011
 
-Mr. Cheteni is the father in the case of Patrick D. He wrote these emails, and they are posted at his request. Times are Pacific. Spelling is as sent. Email addresses, older quoted messages and one sentence are left out.
+Mr. Cheteni is the father in the case of Patrick D. He wrote these emails, and they are posted at his request. Times are Pacific. Spelling is as sent. Email addresses and older quoted messages are left out.
 
 - May 3, 2011: the New Mexico Supreme Court agreed to hear the case.
-- May 13, 2011: Judge Michael T. Murphy, who had granted the guardianship in 2009, was indicted.
+- May 13, 2011: Judge Michael T. Murphy, who had granted the guardianship in 2009, was indicted. He was the one defendant in that case.
+- The investigator's report in that case, at page 9, says Edgar Lopez asked for "Larry Picket" to be appointed a judge. It does not say that Mr. Pickett made a payment.
 - April 2013: the felony counts against Judge Murphy were dismissed, and he pleaded no contest to one misdemeanor.
 
-### May 15, 2011, 11:03 AM, to Andrew Brooks, a friend
+### May 15, 2011, 7:14 AM, to Andrew Brooks, a friend
+
+**Subject:** Re: petition for certiorari
+
+Thanks Drew.
+
+Judge Murphy was indicted on Friday,
+
+http://www.topix.net/forum/source/las-cruces-sun-news/TEUF7IPU5MSGEKK7D
+
+### May 15, 2011, 7:43 AM, to Andrew Brooks
+
+**Subject:** Re: petition for certiorari
+
+I have not talked to Ashley about this, but I am convinced that Beyer is involved in the bribery. For at least two years she was a candidate for judgeship and she fundraised for some of the suspects. Of interest, Larry Pickett (Mark Pickett's father) appears to have paid Richardson. Here is a more detailed report where I got the attached indictment.
+
+http://www.nmpolitics.net/index/2011/05/report-details-allegations-against-murphy/
+
+### May 15, 2011, 11:03 AM, to Andrew Brooks
 
 **Subject:** Re: petition for certiorari
 
@@ -42,7 +61,7 @@ Hi Ed,
 
 I don't know the significance of this. Since Judge Murphy was indicted and his attorney, Michael Stout is married to Marci Beyer I cannot help find some bias in his many rulings in my custody case.
 
-[One sentence removed.] Here is a more detailed report where I got the attached indictment.
+Also, of interest, Larry Pickett (Mark Pickett's father) appears to have paid Richardson. Here is a more detailed report where I got the attached indictment.
 
 http://www.nmpolitics.net/index/2011/05/report-details-allegations-against-murphy/
 
