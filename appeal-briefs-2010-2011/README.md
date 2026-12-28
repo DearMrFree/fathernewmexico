@@ -11,6 +11,6 @@ These are four papers that The Pickett Law Firm filed for the grandparents in th
 
 **What the courts decided.** The Court of Appeals ruled for the father on March 14, 2011: [252 P.3d 812](https://app.midpage.ai/document/freedom-c-v-julie-ann-892945). The Supreme Court reversed on May 30, 2012, ruled for the grandparents, and ordered a prompt new hearing: [280 P.3d 909](https://app.midpage.ai/document/freedom-c-v-brian-d-891808).
 
-What these papers say is argument by one side. The father’s lawyers filed their own briefs, which are not here yet.
+What these papers say is argument by one side. The father’s lawyers filed [their own briefs](../his-appeal-papers-2010-2012/README.md).
 
 Covered in black: the law firm's phone and fax numbers, the child's date of birth, and the family's last name in the first paper. A cover letter to the clerk is left out, because it carried a picture of a bank check.

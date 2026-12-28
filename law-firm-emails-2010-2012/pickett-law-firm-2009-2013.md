@@ -2,10 +2,10 @@
 
 These are 149 emails that Mark L. Pickett or his office sent to Freedom Cheteni. Mr. Pickett was the grandparents’ lawyer in the case of Patrick D. They are posted at Mr. Cheteni’s request. [Two more, from August 12, 2013](pickett-law-firm-2013.md), are on their own page.
 
-- **One side of the conversation.** His replies and the attachments are not here. An email that quoted his words has that part left out.
+- **One side of the conversation.** [His emails to the lawyers](../his-emails-2009-2013/README.md) have their own pages. The attachments are not here. An email that quoted his words has that part left out.
 - **Copied by machine.** Times are Pacific. Repeat copies, and the firm’s signature and notice lines, are left out. Spelling is as written.
 - **Covered, in [brackets].** The family’s last name is shortened to D., as in the published court opinions. Also covered: the family’s home address and phone, the child’s Social Security number, his school, health care and activities, one line about a staff member’s family, and 10 subject lines.
-- **These are one lawyer’s statements in a dispute.** Nothing here is a finding by a court. Mr. Cheteni accused the grandparents and the mother of abuse and other wrongs in emails that are not here. Mr. Pickett wrote that his clients denied it.
+- **These are one lawyer’s statements in a dispute.** Nothing here is a finding by a court. Mr. Cheteni accused the grandparents and the mother of abuse and other wrongs in emails that are not posted. Mr. Pickett wrote that his clients denied it.
 
 ## 2009
 

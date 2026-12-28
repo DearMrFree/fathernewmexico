@@ -2,7 +2,7 @@
 
 These are 140 emails that attorney Marci E. Beyer or her office sent to Freedom Cheteni. She was the lawyer for the mother in the case of Patrick D. Voters elected her a district judge on November 6, 2012. All but the last of these emails were sent before that day. They are posted at his request.
 
-- **One side of the conversation.** His replies and the attachments are not here.
+- **One side of the conversation.** [His emails to the lawyers](../his-emails-2009-2013/README.md) have their own pages. The attachments are not here.
 - **Copied by machine.** Words in [brackets] replace covered details: phone numbers, email addresses, staff names, employers, amounts, and the names of family members. Office signature lines are left out. Spelling is as written.
 - **A few lines are covered.** In emails 3, 9, 41, 54 and 62, lines about the mother’s jobs, taxes or schooling, or about the child’s care, are covered and marked.
 - **These are one lawyer’s statements in a dispute.** Nothing here is a finding by a court. No finding of misconduct against her was found in the records searched.

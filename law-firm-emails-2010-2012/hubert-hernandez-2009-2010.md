@@ -2,7 +2,7 @@
 
 These are 10 short emails that Ms. Beyer’s staff at Hubert & Hernandez sent to Freedom Cheteni. The last one came as she was moving to her own office. She was the lawyer for the mother in the case of Patrick D. They are posted at his request. Her own emails are on [the main page](README.md).
 
-- **One side of the conversation.** His replies and the attachments are not here. An email that quoted his words has that part left out.
+- **One side of the conversation.** [His emails to the lawyers](../his-emails-2009-2013/README.md) have their own pages. The attachments are not here. An email that quoted his words has that part left out.
 - **Copied by machine.** Times are Pacific. Repeat copies, and the firm’s signature and notice lines, are left out. Spelling is as written.
 - **Covered, in [brackets].** The family’s last name is shortened to D., as in the published court opinions.
 
