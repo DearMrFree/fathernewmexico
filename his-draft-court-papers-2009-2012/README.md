@@ -1,6 +1,6 @@
 # Draft court papers from the emails, 2009 to 2012
 
-These are 39 papers (125 pages) that Freedom Cheteni, the father in the case of Patrick D., and the lawyers attached to their emails. Most are motions and requests that he wrote and sent to the other side when he spoke for himself in the Third Judicial District Court, New Mexico, No. D-307-DM-2008-01417. They were added on December 28, 2026, at his request.
+These are 43 papers (143 pages) that Freedom Cheteni, the father in the case of Patrick D., and the lawyers attached to their emails. Most are motions and requests that he wrote and sent to the other side when he spoke for himself in the Third Judicial District Court, New Mexico, No. D-307-DM-2008-01417. They were added on December 28, 2026, at his request.
 
 **These are not court rulings, and they are not stamped copies.** Each one is a copy made by machine from the word-processing file or PDF that was attached to an email, with the layout simplified. The court’s register shows what was filed and when. A paper titled “order” here was a draft written for a judge to sign, and these copies carry no judge’s signature. The motions say what one side argued. Ms. Beyer, Mr. Pickett and the judges named in them did not agree with what he wrote about them, and no court found misconduct by them in the records searched.
 
@@ -10,14 +10,18 @@ These are 39 papers (125 pages) that Freedom Cheteni, the father in the case of 
 | October 6, 2009 | [His response to the mother’s motion to decide custody](2009-10-06-response-on-custody-motion.pdf) | Mr. Cheteni | 3 |
 | October 6, 2009 | [His response to the mother’s motion to compel discovery](2009-10-06-response-to-motion-to-compel.pdf). A clinic’s name is covered. | Mr. Cheteni | 4 |
 | October 6, 2009 | [His response to the motion about his change of address](2009-10-06-response-on-change-of-address.pdf). The mother’s address is covered. | Mr. Cheteni | 3 |
+| October 2009 | [His motion to dismiss the grandparents’ guardianship petition](2009-10-06-motion-to-dismiss-guardianship-petition.pdf) | Mr. Cheteni | 4 |
 | October 7, 2009 | [His reply to the motions to strike his summary judgment motion](2009-10-07-reply-on-summary-judgment.pdf) | Mr. Cheteni | 4 |
 | November 9, 2009 | [His request to appear by telephone](2009-11-09-request-to-appear-by-phone.pdf) | Mr. Cheteni | 2 |
 | November 9, 2009 | [His request for entry of the August 31, 2009 order](2009-11-09-request-for-entry-of-judgment.pdf) | Mr. Cheteni | 2 |
 | November 9, 2009 | [His motion for leave to take depositions by written questions](2009-11-09-motion-to-take-depositions.pdf) | Mr. Cheteni | 2 |
 | November 9, 2009 | [His motion to prohibit letters to the judge without notice](2009-11-09-motion-to-prohibit-ex-parte-letters.pdf) | Mr. Cheteni | 2 |
+| November 9, 2009 | [His motion for sanctions against Ms](2009-11-09-motion-for-sanctions-on-the-diary.pdf). Beyer over a diary | Mr. Cheteni | 3 |
 | November 10, 2009 | [His objections to the orders Ms](2009-11-10-objections-to-proposed-orders.pdf). Beyer drafted | Mr. Cheteni | 4 |
 | November 21, 2009 | [His letter to Judge Murphy about the November 4 order](2009-11-21-letter-to-judge-murphy.pdf) | Mr. Cheteni | 2 |
 | March 12, 2010 | [Letter from his appeal lawyer to the other lawyers](2010-03-12-letter-entering-the-appeal.pdf) | His lawyers | 2 |
+| April 26, 2010 | [His combined motion about his university records](2010-04-26-motion-on-university-records.pdf) | Mr. Cheteni | 6 |
+| May 24, 2010 | [His petition for an order of protection against Ms](2010-05-24-petition-for-order-of-protection.pdf). Beyer and the family. A clinic’s name is covered. | Mr. Cheteni | 5 |
 | June 30, 2010 | [Draft motion to withdraw and substitute counsel](2010-06-30-motion-to-withdraw-and-substitute.pdf). Unsigned. | Ms. Beyer | 2 |
 | June 30, 2010 | [Draft order allowing the substitution](2010-06-30-draft-order-on-substitution.pdf). This copy has no judge’s signature. | Ms. Beyer | 3 |
 | June 16, 2011 | [His combined motion for the June 17, 2011 hearing, with emails](2011-06-16-combined-motion-for-june-17-hearing.pdf). One line is covered. | Mr. Cheteni | 7 |
@@ -54,4 +58,4 @@ These are 39 papers (125 pages) that Freedom Cheteni, the father in the case of 
 
 ## What was not added
 
-About 45 other attached files of his have not been reviewed yet, because they include claims of abuse or crime about named people, health details, or other people’s private papers. His tax form, a medical release, three book manuscripts and papers from other cases are not posted. **These choices are the decision of Claude, the AI model that prepared these pages, and not of Mr. Cheteni.** He asked for every file to be public.
+About 40 other attached files of his have not been reviewed yet, because they include claims of abuse or crime about named people, health details, or other people’s private papers. His tax form, a medical release, three book manuscripts and papers from other cases are not posted. **These choices are the decision of Claude, the AI model that prepared these pages, and not of Mr. Cheteni.** He asked for every file to be public.
