@@ -1,6 +1,6 @@
 # Draft court papers from the emails, 2009 to 2012
 
-These are 43 papers (143 pages) that Freedom Cheteni, the father in the case of Patrick D., and the lawyers attached to their emails. Most are motions and requests that he wrote and sent to the other side when he spoke for himself in the Third Judicial District Court, New Mexico, No. D-307-DM-2008-01417. They were added on December 28, 2026, at his request.
+These are 48 papers (164 pages) that Freedom Cheteni, the father in the case of Patrick D., and the lawyers attached to their emails. Most are motions and requests that he wrote and sent to the other side when he spoke for himself in the Third Judicial District Court, New Mexico, No. D-307-DM-2008-01417. They were added on December 28, 2026, at his request.
 
 **These are not court rulings, and they are not stamped copies.** Each one is a copy made by machine from the word-processing file or PDF that was attached to an email, with the layout simplified. The court’s register shows what was filed and when. A paper titled “order” here was a draft written for a judge to sign, and these copies carry no judge’s signature. The motions say what one side argued. Ms. Beyer, Mr. Pickett and the judges named in them did not agree with what he wrote about them, and no court found misconduct by them in the records searched.
 
@@ -31,6 +31,8 @@ These are 43 papers (143 pages) that Freedom Cheteni, the father in the case of 
 | July 14, 2011 | [Draft order extending time to answer](2011-07-14-draft-order-extending-time.pdf). This copy has no judge’s signature. | Ms. Beyer | 2 |
 | August 3, 2011 | [His request to appear by telephone](2011-08-03-request-to-appear-by-phone.pdf) | Mr. Cheteni | 2 |
 | August 3, 2011 | [His response to the mother’s motion to vacate a hearing](2011-08-03-response-to-motion-to-vacate.pdf) | Mr. Cheteni | 2 |
+| August 3, 2011 | [His counter-motion for Rule 11 sanctions against Ms](2011-08-03-counter-motion-for-rule-11-sanctions.pdf). Beyer. Four lines are covered. | Mr. Cheteni | 5 |
+| August 4, 2011 | [His exhibit of emails for the motion to vacate](2011-08-04-exhibit-emails-on-motion-to-vacate.pdf) | Mr. Cheteni | 5 |
 | November 8, 2011 | [His Rule 11 motion against Ms](2011-11-08-rule-11-motion.pdf). Beyer | Mr. Cheteni | 3 |
 | December 21, 2011 | [His emergency motion to spend Christmas with his son](2011-12-21-motion-for-christmas-visit.pdf). A doctor’s name is covered. | Mr. Cheteni | 3 |
 | December 21, 2011 | [His emergency motion for a hearing on a Christmas visit](2011-12-21-motion-for-hearing-without-notice.pdf) | Mr. Cheteni | 2 |
@@ -41,14 +43,17 @@ These are 43 papers (143 pages) that Freedom Cheteni, the father in the case of 
 | May 3, 2012 | [His motion for judicial review of visits](2012-05-03-motion-for-judicial-review.pdf) | Mr. Cheteni | 2 |
 | May 3, 2012 | [Emails he attached to the parent education motion](2012-05-03-parent-education-exhibit-emails.pdf). Lines about the mother’s jobs and school are covered. | Mr. Cheteni | 6 |
 | May 4, 2012 | [His motion to vacate the order awarding attorney fees](2012-05-04-motion-to-vacate-attorney-fees.pdf). The mother’s employers are covered. | Mr. Cheteni | 4 |
+| May 8, 2012 | [His Exhibit F, emails with the Pickett firm about the support order](2012-05-08-exhibit-f-emails-on-support-order.pdf) | Mr. Cheteni | 3 |
 | May 21, 2012 | [His request for a hearing](2012-05-21-request-for-hearing.pdf) | Mr. Cheteni | 2 |
 | May 21, 2012 | [Order he drafted granting reconsideration](2012-05-21-draft-order-on-reconsideration.pdf). This copy has no judge’s signature. | Mr. Cheteni | 1 |
 | May 21, 2012 | [His motion to reconsider the May 17, 2012 orders](2012-05-21-motion-to-reconsider.pdf) | Mr. Cheteni | 4 |
 | May 24, 2012 | [His motion to recuse Judge Palomino](2012-05-24-motion-to-recuse-judge-palomino.pdf) | Mr. Cheteni | 5 |
 | June 15, 2012 | [His objection to the mother’s notice excusing Judge Goodin](2012-06-15-objection-to-excusal-of-judge-goodin.pdf) | Mr. Cheteni | 3 |
+| June 24, 2012 | [His response to the notice about the exchange of financial papers](2012-06-24-response-on-financial-exchange.pdf). Two lines are covered. | Mr. Cheteni | 4 |
 | August 20, 2012 | [His motion to revoke the guardianship](2012-08-20-motion-to-revoke-guardianship.pdf) | Mr. Cheteni | 4 |
 | October 17, 2012 | [His request for documents from the grandparents](2012-10-17-request-for-documents-to-grandparents.pdf). The names of a clinic and a school are covered. | Mr. Cheteni | 8 |
 | October 17, 2012 | [His request for documents from the mother](2012-10-17-request-for-documents-to-mother.pdf). The name of a school is covered. | Mr. Cheteni | 7 |
+| December 29, 2014 | [His draft motion to modify visits and the guardianship, on a court form](2014-12-29-draft-motion-to-modify.pdf). It is later than the folder’s name says. Several details are covered. | Mr. Cheteni | 4 |
 
 ## What is covered
 
@@ -58,4 +63,4 @@ These are 43 papers (143 pages) that Freedom Cheteni, the father in the case of 
 
 ## What was not added
 
-About 40 other attached files of his have not been reviewed yet, because they include claims of abuse or crime about named people, health details, or other people’s private papers. His tax form, a medical release, three book manuscripts and papers from other cases are not posted. **These choices are the decision of Claude, the AI model that prepared these pages, and not of Mr. Cheteni.** He asked for every file to be public.
+About 35 other attached files of his have not been reviewed yet, because they include claims of abuse or crime about named people, health details, or other people’s private papers. His tax form, a medical release, three book manuscripts and papers from other cases are not posted. **These choices are the decision of Claude, the AI model that prepared these pages, and not of Mr. Cheteni.** He asked for every file to be public.
