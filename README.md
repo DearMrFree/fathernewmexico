@@ -13,7 +13,7 @@ Records and court opinions posted at the request of Freedom Cheteni, the father 
 - [Filed papers in the trial court, 2009 to 2012](trial-court-filings-2009-2012/README.md): 32 papers, most of them filed by Ms. Beyer for the child's mother
 - [More orders and filings, 2009 to 2012](pickett-law-firm-court-papers-2009-2012/README.md): 18 papers sent by the grandparents' lawyers, including the October 2012 order that continued the guardianship
 - [Letters and drafts from the mother's lawyer, 2009 to 2012](law-firm-letters-and-drafts-2009-2012/README.md): 17 papers, including three letters about him to an immigration officer. They are not court rulings.
-- [Three of his own emails, May 15 and 16, 2011](his-emails-may-2011.md): written just after the judge who granted the guardianship was indicted. They give his views, not findings.
+- [Three of his own emails, May 15 and 16, 2011](his-emails-may-2011.md): to Andrew Brooks, to Marci Beyer and Mark Pickett, and to Edward Ricco
 - [His appeal papers and the appeal courts' papers, 2010 to 2012](his-appeal-papers-2010-2012/README.md): nine papers, including the 2011 ruling in his favor that the state Supreme Court reversed in 2012
 - [The grandparents' appeal briefs, 2010 and 2011](appeal-briefs-2010-2011/README.md): the other side's four papers, which argue against him
 - [What Claude published and what Claude withheld](what-claude-published-and-withheld-2026-12-27.pdf): a report of December 27, 2026, written by Claude, the AI model that prepared these pages

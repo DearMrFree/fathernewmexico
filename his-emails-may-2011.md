@@ -1,13 +1,10 @@
 # Three emails by Freedom Cheteni, May 15 and 16, 2011
 
-Mr. Cheteni is the father in the case of Patrick D. The New Mexico Supreme Court had agreed to hear the case on May 3, 2011. Judge Michael T. Murphy, who had granted the guardianship in 2009, was indicted on May 13, 2011. The emails are posted at Mr. Cheteni's request. Times are Pacific. Spelling is as sent.
+Mr. Cheteni is the father in the case of Patrick D. He wrote these emails, and they are posted at his request. Times are Pacific. Spelling is as sent. Email addresses, older quoted messages and one sentence are left out.
 
-**Read these as what one side wrote at the time.** They give his views and suspicions. They are not findings by any court.
-
-- The accusations in the second email are his. No court ruling known to him finds that Ms. Beyer committed fraud, bribed or tried to bribe a judge, or lied to a federal agency.
-- What the first email says Mr. Ricco thought is Mr. Cheteni's account of a talk. It is not Mr. Ricco's own statement.
-- Judge Murphy denied the charges. The felony counts were dismissed in April 2013, and he pleaded no contest to one misdemeanor. No charge concerned this case.
-- One sentence about a person outside the case is removed from the third email, because no paper in hand supports it. Email addresses and older quoted messages are left out. Other emails from the same two days are not posted here.
+- May 3, 2011: the New Mexico Supreme Court agreed to hear the case.
+- May 13, 2011: Judge Michael T. Murphy, who had granted the guardianship in 2009, was indicted.
+- April 2013: the felony counts against Judge Murphy were dismissed, and he pleaded no contest to one misdemeanor.
 
 ### May 15, 2011, 11:03 AM, to Andrew Brooks, a friend
 
@@ -17,7 +14,7 @@ Haven't discussed the indictment, but I told him last week about the possibility
 
 I will call him tomorrow....just came back from church :)
 
-*"Him" is Edward Ricco, Mr. Cheteni's appeal lawyer. Mr. Brooks had asked if he had discussed the news with Mr. Ricco.*
+*"Him" is Edward Ricco, Mr. Cheteni's appeal lawyer.*
 
 ### May 15, 2011, 2:49 PM, to Marci Beyer, the mother's lawyer, with a copy to Mark Pickett, the grandparents' lawyer
 
@@ -36,8 +33,6 @@ I am therefore requesting an address where I can mail my renewed motion/complain
 Thanks,
 
 Freedom Cheteni
-
-*The judge granted the motion this email objects to at a hearing on June 17, 2011. This email does not mention that Ms. Beyer was married to Judge Murphy's lawyer.*
 
 ### May 16, 2011, 7:17 AM, to Edward Ricco, his appeal lawyer
 
